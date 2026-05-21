@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./hero.png" alt="Ambisphere — ambient runtime for local entities" width="100%" />
+</p>
+
 # Ambisphere
 
 **Ambient runtime and entity framework for agentic, local-first, and operational software.**
