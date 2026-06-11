@@ -8,7 +8,7 @@
 
 Modern systems are increasingly agentic, asynchronous, and operationally complex. Dashboards, notifications, log streams, and chat windows do not scale gracefully as software becomes more autonomous, persistent, and context-aware. Ambisphere explores a different interaction layer: persistent, lightweight entities that make state legible without demanding attention.
 
-The project is at concept stage. The primary output today is **specs, research notes, and proposals** — code follows once a spec has cleared review.
+The project is in its **design / specification stage**. The foundational paradigm and per-tier implementation language are decided and recorded in `runtime`'s ADR-0001, and a full draft design-spec suite is in review. The primary output remains **specs, research notes, and proposals** — code follows once a spec has cleared review.
 
 ---
 
@@ -32,9 +32,9 @@ The work begins from philosophy and runtime concepts, not implementation. Propos
 
 ### [`runtime`](https://github.com/ambisphere/runtime)
 
-The core ambient runtime — persistent entity state, semantic event ingestion, state reduction, attention routing, renderer abstraction. Concept/RFP stage; specs and research notes live alongside the runtime as it takes shape.
+The core ambient runtime — persistent entity state, semantic event ingestion, state reduction, attention routing, renderer abstraction. Design/specification stage: ADR-0001 fixes the paradigm (capability-gated actor-write / event-log source-of-truth / ECS-read materialized view) and per-tier language (Rust core, best-per-platform renderers, polyglot adapters), with a full draft design-spec suite in review.
 
-→ [Vision](https://github.com/ambisphere/runtime/blob/main/specs/VISION.md) · [RFP](https://github.com/ambisphere/runtime/blob/main/RFP.md) · [SRS](https://github.com/ambisphere/runtime/blob/main/specs/SRS.md) · [Persona prior art](https://github.com/ambisphere/runtime/blob/main/specs/drafts/persona-prior-art.md)
+→ [Vision](https://github.com/ambisphere/runtime/blob/main/specs/VISION.md) · [RFP](https://github.com/ambisphere/runtime/blob/main/RFP.md) · [SRS](https://github.com/ambisphere/runtime/blob/main/specs/SRS.md) · [ADR-0001](https://github.com/ambisphere/runtime/blob/main/specs/drafts/ADR-0001-runtime-paradigm-and-language.md) · [Design spec index](https://github.com/ambisphere/runtime/blob/main/specs/drafts/DESIGN-SPEC-INDEX.md) · [Persona prior art](https://github.com/ambisphere/runtime/blob/main/specs/drafts/persona-prior-art.md)
 
 <!-- More projects will pin here as they are cut: renderer SDKs, framework bindings, reference entities, hatch-style authoring skills. -->
 
